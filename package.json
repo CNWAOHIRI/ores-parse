@@ -1,0 +1,15 @@
+{
+  "name": "ores-parse",
+  "author": "Ores Tech",
+  "description": "Extract text from selected PDF pages. Scans require separate OCR.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./parse/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}
